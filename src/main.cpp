@@ -335,7 +335,7 @@ void setup() {
     PORTB &= ~_BV(PULSE_BIT); // D9 pull-up letiltása
 
     lcd.begin();
-    lcd.setContrast(65);
+    lcd.setContrast(20);
     lcd.setTextSize(1);
     lcd.setTextColor(BLACK);
     lcd.setRotation(2); // LCD elforgatása 180 fokkal

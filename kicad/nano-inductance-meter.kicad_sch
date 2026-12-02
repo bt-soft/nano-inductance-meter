@@ -418,6 +418,302 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Comparator:LM393"
+			(pin_names
+				(offset 0.127)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 3.81 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LM393"
+				(at 6.35 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm393.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cmp open collector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* SOP*5.28x5.23mm*P1.27mm* VSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LM393_1_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.508) (xy 2.794 -0.508) (xy 3.302 0) (xy 2.794 0.508) (xy 2.286 0) (xy 2.794 -0.508)
+						(xy 2.286 -0.508)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin open_collector line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LM393_2_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.508) (xy 2.794 -0.508) (xy 3.302 0) (xy 2.794 0.508) (xy 2.286 0) (xy 2.794 -0.508)
+						(xy 2.286 -0.508)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LM393_3_1"
+				(pin power_in line
+					(at -2.54 -7.62 90)
+					(length 3.81)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 3.81)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x08"
 			(pin_names
 				(offset 1.016)
@@ -3204,16 +3500,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Schmitt-trigger"
-		(exclude_from_sim no)
-		(at 187.96 50.038 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "445c5c47-6c9f-4592-b67e-c3c8a2f9490b")
-	)
 	(text "Vcc/2 (Vref)"
 		(exclude_from_sim no)
 		(at 118.872 96.012 0)
@@ -3224,26 +3510,6 @@
 		)
 		(uuid "5ac4ecba-cfe4-459c-885b-bee38e38299b")
 	)
-	(text "Erősítő ~11x\n(~158Hz-től)"
-		(exclude_from_sim no)
-		(at 126.746 53.086 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c0da1086-c607-448d-ade0-7c84ba7a27d6")
-	)
-	(text "Erősítő ~100x\n"
-		(exclude_from_sim no)
-		(at 159.766 55.372 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "ed1c29e8-0953-48b6-a0d5-b9021e8a94b2")
-	)
 	(junction
 		(at 167.64 80.01)
 		(diameter 0)
@@ -3251,10 +3517,10 @@
 		(uuid "02b942df-e3ec-4078-9444-e7d4a7360ee8")
 	)
 	(junction
-		(at 167.64 40.64)
+		(at 132.08 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "03a7c1ce-ec67-42a2-9c8e-20bf579ba27b")
+		(uuid "039b65fd-792e-4906-81d1-a73dc08ed8f5")
 	)
 	(junction
 		(at 167.64 74.93)
@@ -3263,7 +3529,25 @@
 		(uuid "056df6e6-7c2b-4465-b7ee-5e19cea4494c")
 	)
 	(junction
-		(at 87.63 35.56)
+		(at 78.74 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2580000b-63bb-4f4f-9ed0-12f86429ea70")
+	)
+	(junction
+		(at 168.91 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33a7aa38-cb29-4d4e-8caa-cad1d9581fbb")
+	)
+	(junction
+		(at 185.42 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3ceea12c-8fc1-408c-a6af-6b28308cb1f1")
+	)
+	(junction
+		(at 82.55 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "40627794-1038-461d-8c04-b48bdbe06c5e")
@@ -3275,28 +3559,22 @@
 		(uuid "4838f1ed-194f-4667-afe1-d97f699d7ba8")
 	)
 	(junction
-		(at 87.63 58.42)
+		(at 82.55 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b6f819d-f9ff-433a-a96e-5a6f8b6b7739")
 	)
 	(junction
-		(at 87.63 43.18)
+		(at 82.55 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "65701738-f162-44a6-a5f6-3c370b3380c3")
 	)
 	(junction
-		(at 142.24 49.53)
+		(at 132.08 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6a673774-dd13-4241-99bd-ac5b56852e60")
-	)
-	(junction
-		(at 171.45 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6b122e97-0854-4f5d-98ec-61353e6a066f")
 	)
 	(junction
 		(at 175.26 80.01)
@@ -3323,19 +3601,19 @@
 		(uuid "8977ff82-1eed-4746-a74a-47a98cb999b1")
 	)
 	(junction
+		(at 157.48 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "898c3708-f2fb-4fb8-b833-9abd3ac95275")
+	)
+	(junction
 		(at 111.76 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9bb47a17-aa59-4752-8156-c7ae9a6bfe3a")
 	)
 	(junction
-		(at 190.5 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c7195170-b9d9-46cd-96e7-c12296219b96")
-	)
-	(junction
-		(at 82.55 86.36)
+		(at 85.09 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd6bdf4c-5fe5-415e-918f-b702edec57be")
@@ -3359,12 +3637,6 @@
 		(uuid "e5b69480-e01a-43f4-b83a-0ae005554e25")
 	)
 	(junction
-		(at 142.24 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e7ec631a-d288-4074-82ff-e795d0095fd9")
-	)
-	(junction
 		(at 111.76 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3375,6 +3647,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eab82b9f-8080-430f-8d8d-d64828fb828e")
+	)
+	(junction
+		(at 185.42 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef6f18fc-18e7-4ab8-af45-4eaca54741de")
 	)
 	(junction
 		(at 175.26 85.09)
@@ -3492,7 +3770,17 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 68.58) (xy 111.76 68.58)
+			(xy 172.72 27.94) (xy 168.91 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12ae9497-a4c0-4c67-8ad3-7f66ac8980f7")
+	)
+	(wire
+		(pts
+			(xy 82.55 68.58) (xy 111.76 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3522,7 +3810,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 58.42) (xy 93.98 58.42)
+			(xy 82.55 58.42) (xy 88.9 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3562,7 +3850,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 49.53) (xy 157.48 49.53)
+			(xy 132.08 49.53) (xy 146.05 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3572,7 +3860,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 43.18) (xy 142.24 49.53)
+			(xy 132.08 43.18) (xy 132.08 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3582,13 +3870,13 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 43.18) (xy 190.5 26.67)
+			(xy 27.94 110.49) (xy 27.94 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "20de790a-d61c-4e6f-b389-b2bdcae35399")
+		(uuid "23f13015-84c7-459c-af40-e5d0a3e2222a")
 	)
 	(wire
 		(pts
@@ -3602,53 +3890,33 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 40.64) (xy 175.26 40.64)
+			(xy 170.18 68.58) (xy 132.08 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "28e0ecd4-d96c-4b8b-9771-20b4a50aa52d")
+		(uuid "28aec296-9cc8-48ce-a4ca-db992073bcf1")
 	)
 	(wire
 		(pts
-			(xy 185.42 26.67) (xy 190.5 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bd53381-9b36-4564-96b2-d1c5dfebbe2a")
-	)
-	(wire
-		(pts
-			(xy 190.5 20.32) (xy 190.5 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bf539f6-936d-44e3-b3ea-51c5c5638858")
-	)
-	(wire
-		(pts
-			(xy 175.26 45.72) (xy 175.26 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d1165d8-284e-45cf-9cc6-6f3756372649")
-	)
-	(wire
-		(pts
-			(xy 13.97 20.32) (xy 190.5 20.32)
+			(xy 13.97 20.32) (xy 185.42 20.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2f3c5dac-dc1c-44d4-a642-bc00ae1139c1")
+	)
+	(wire
+		(pts
+			(xy 78.74 86.36) (xy 85.09 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "314c844c-daab-45bc-88ff-50c9817e4ef5")
 	)
 	(wire
 		(pts
@@ -3662,7 +3930,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 86.36) (xy 82.55 86.36)
+			(xy 92.71 86.36) (xy 85.09 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3702,7 +3970,17 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 49.53) (xy 167.64 40.64)
+			(xy 185.42 27.94) (xy 185.42 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3db4545e-fe41-4b1d-ac6f-b33417808b72")
+	)
+	(wire
+		(pts
+			(xy 157.48 49.53) (xy 157.48 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3742,23 +4020,33 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 68.58) (xy 175.26 68.58)
+			(xy 78.74 86.36) (xy 78.74 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4aa9d355-6708-43ad-ab5e-4147261e4457")
+		(uuid "4d11ba9b-7385-4537-9ea6-68973588dcba")
 	)
 	(wire
 		(pts
-			(xy 72.39 91.44) (xy 72.39 86.36)
+			(xy 69.85 91.44) (xy 69.85 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4e61207b-32cf-4e8e-883c-9c2f80e7c5d1")
+	)
+	(wire
+		(pts
+			(xy 170.18 45.72) (xy 170.18 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e793546-c243-48ca-96f3-7592a3487c82")
 	)
 	(wire
 		(pts
@@ -3802,7 +4090,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 38.1) (xy 147.32 38.1)
+			(xy 128.27 38.1) (xy 137.16 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3812,13 +4100,23 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 86.36) (xy 82.55 91.44)
+			(xy 85.09 86.36) (xy 85.09 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "613adb19-e26d-4266-a50f-123910bc8e42")
+	)
+	(wire
+		(pts
+			(xy 180.34 27.94) (xy 185.42 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "626fc425-e65b-4e30-a3ca-2a51812004bf")
 	)
 	(wire
 		(pts
@@ -3832,7 +4130,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 86.36) (xy 82.55 83.82)
+			(xy 85.09 86.36) (xy 85.09 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3842,7 +4140,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 73.66) (xy 82.55 76.2)
+			(xy 85.09 73.66) (xy 85.09 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3872,13 +4170,23 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 35.56) (xy 19.05 35.56)
+			(xy 66.04 35.56) (xy 19.05 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7121b8e4-4cc4-44e0-b68b-8cad3d3a6dbf")
+	)
+	(wire
+		(pts
+			(xy 190.5 34.29) (xy 190.5 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "740018af-d145-4464-ac0c-e1fc363f2ecf")
 	)
 	(wire
 		(pts
@@ -3892,17 +4200,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 40.64) (xy 171.45 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "780af311-7bc7-4d20-a9ba-556152878efa")
-	)
-	(wire
-		(pts
-			(xy 72.39 99.06) (xy 72.39 104.14)
+			(xy 69.85 99.06) (xy 69.85 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3912,7 +4210,27 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 58.42) (xy 87.63 68.58)
+			(xy 41.91 110.49) (xy 41.91 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78d29a6b-e2eb-4711-84b0-528c64a5eea2")
+	)
+	(wire
+		(pts
+			(xy 27.94 128.27) (xy 27.94 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b8786a9-43f0-4ea9-a999-f75cf8d16236")
+	)
+	(wire
+		(pts
+			(xy 82.55 58.42) (xy 82.55 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3922,7 +4240,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 86.36) (xy 82.55 86.36)
+			(xy 69.85 86.36) (xy 78.74 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3932,7 +4250,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 35.56) (xy 87.63 43.18)
+			(xy 82.55 35.56) (xy 82.55 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3992,7 +4310,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 43.18) (xy 93.98 46.99)
+			(xy 88.9 43.18) (xy 88.9 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4012,7 +4330,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 58.42) (xy 87.63 58.42)
+			(xy 74.93 58.42) (xy 82.55 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4072,7 +4390,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 43.18) (xy 93.98 43.18)
+			(xy 82.55 43.18) (xy 88.9 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4099,6 +4417,16 @@
 			(type default)
 		)
 		(uuid "a3588262-d892-4453-b1df-e83bd8f98a96")
+	)
+	(wire
+		(pts
+			(xy 167.64 40.64) (xy 168.91 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3bcb364-6f29-4c36-938a-7e0e9a3caf68")
 	)
 	(wire
 		(pts
@@ -4132,7 +4460,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 46.99) (xy 80.01 43.18)
+			(xy 74.93 46.99) (xy 74.93 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4142,7 +4470,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 49.53) (xy 142.24 50.8)
+			(xy 132.08 49.53) (xy 132.08 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4152,7 +4480,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 99.06) (xy 82.55 104.14)
+			(xy 85.09 99.06) (xy 85.09 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4172,7 +4500,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 43.18) (xy 87.63 43.18)
+			(xy 74.93 43.18) (xy 82.55 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4192,6 +4520,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 43.18) (xy 185.42 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae6524a3-8958-400c-86d6-32bacf103d1b")
+	)
+	(wire
+		(pts
 			(xy 175.26 92.71) (xy 177.8 92.71)
 		)
 		(stroke
@@ -4202,7 +4540,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 58.42) (xy 93.98 54.61)
+			(xy 88.9 58.42) (xy 88.9 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4212,7 +4550,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 49.53) (xy 167.64 49.53)
+			(xy 153.67 49.53) (xy 157.48 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4222,7 +4560,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 58.42) (xy 142.24 68.58)
+			(xy 132.08 58.42) (xy 132.08 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4252,17 +4590,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 26.67) (xy 171.45 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cde513f5-26ac-4452-b7e1-02bf01b62e09")
-	)
-	(wire
-		(pts
-			(xy 162.56 40.64) (xy 167.64 40.64)
+			(xy 152.4 40.64) (xy 157.48 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4282,6 +4610,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 20.32) (xy 185.42 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d09503e3-f61c-4e55-a98d-4c09780e5d56")
+	)
+	(wire
+		(pts
 			(xy 111.76 48.26) (xy 111.76 40.64)
 		)
 		(stroke
@@ -4289,6 +4627,36 @@
 			(type default)
 		)
 		(uuid "d9b84b71-a370-4142-b6a6-086b5921625c")
+	)
+	(wire
+		(pts
+			(xy 157.48 40.64) (xy 160.02 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db5a4999-216b-4c40-90ba-feb5da61541c")
+	)
+	(wire
+		(pts
+			(xy 78.74 99.06) (xy 78.74 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de78d09f-f1f9-446b-94a6-eeefade9a149")
+	)
+	(wire
+		(pts
+			(xy 190.5 21.59) (xy 190.5 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1c27e68-031e-4fa3-bdc0-6048d546e4d4")
 	)
 	(wire
 		(pts
@@ -4302,7 +4670,17 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 35.56) (xy 87.63 35.56)
+			(xy 168.91 27.94) (xy 168.91 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7864d54-083d-4c08-bf54-82dcd77ffee9")
+	)
+	(wire
+		(pts
+			(xy 73.66 35.56) (xy 111.76 35.56)
 		)
 		(stroke
 			(width 0)
@@ -4312,23 +4690,13 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 43.18) (xy 142.24 43.18)
+			(xy 137.16 43.18) (xy 132.08 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ee29578f-16c4-4ce4-9e01-07542e4537b6")
-	)
-	(wire
-		(pts
-			(xy 87.63 35.56) (xy 111.76 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee555b63-8e0f-4664-990b-6d439143bc5d")
 	)
 	(wire
 		(pts
@@ -4342,7 +4710,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 68.58) (xy 142.24 68.58)
+			(xy 111.76 68.58) (xy 132.08 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4352,17 +4720,17 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 26.67) (xy 171.45 40.64)
+			(xy 168.91 40.64) (xy 170.18 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fdf7e5e6-439b-40ab-af71-9e49c6b8338c")
+		(uuid "f480c560-459b-497a-8973-2558870e3692")
 	)
 	(wire
 		(pts
-			(xy 80.01 54.61) (xy 80.01 58.42)
+			(xy 74.93 54.61) (xy 74.93 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4785,7 +5153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005bb0c1d5")
-		(property "Reference" "R13"
+		(property "Reference" "R14"
 			(at 166.624 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4848,7 +5216,7 @@
 		(instances
 			(project "nano-inductance-meter"
 				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
-					(reference "R13")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -5102,7 +5470,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005bb24d51")
-		(property "Reference" "R8"
+		(property "Reference" "R9"
 			(at 186.69 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5165,7 +5533,7 @@
 		(instances
 			(project "nano-inductance-meter"
 				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
-					(reference "R8")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -5182,7 +5550,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005bb24eeb")
-		(property "Reference" "R9"
+		(property "Reference" "R10"
 			(at 186.69 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5245,7 +5613,7 @@
 		(instances
 			(project "nano-inductance-meter"
 				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
-					(reference "R9")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -5262,7 +5630,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005bb25049")
-		(property "Reference" "R10"
+		(property "Reference" "R11"
 			(at 186.69 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5325,7 +5693,7 @@
 		(instances
 			(project "nano-inductance-meter"
 				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
-					(reference "R10")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -5342,7 +5710,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005bb250af")
-		(property "Reference" "R11"
+		(property "Reference" "R12"
 			(at 186.69 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5405,7 +5773,7 @@
 		(instances
 			(project "nano-inductance-meter"
 				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
-					(reference "R11")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -5422,7 +5790,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005bb25229")
-		(property "Reference" "R12"
+		(property "Reference" "R13"
 			(at 186.69 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5485,7 +5853,7 @@
 		(instances
 			(project "nano-inductance-meter"
 				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
-					(reference "R12")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -5892,6 +6260,124 @@
 		)
 	)
 	(symbol
+		(lib_id "Amplifier_Operational:MCP6004")
+		(at 44.45 120.65 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02461e9d-53f2-4ecf-ae26-da94daa3639a")
+		(property "Reference" "U1"
+			(at 43.18 119.3799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MCP6004"
+			(at 43.18 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
+			(at 45.72 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 44.45 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "5ade5247-48ed-4a15-b84d-e4169f44cc6f")
+		)
+		(pin "9"
+			(uuid "2fd5c616-fc3e-45e9-8490-19a795c34fa7")
+		)
+		(pin "12"
+			(uuid "69d983b4-c91d-477d-8148-8e1bf1a5e7a8")
+		)
+		(pin "14"
+			(uuid "8c3bd887-c246-46c3-a75d-c9561915cf06")
+		)
+		(pin "1"
+			(uuid "b10e6e6c-b3e8-4f9d-b3bb-e944b287cfcb")
+		)
+		(pin "2"
+			(uuid "2f4465d7-a146-4121-b9d9-0e0934e916c6")
+		)
+		(pin "3"
+			(uuid "49d029c9-6024-40c0-8ced-4796fa990d23")
+		)
+		(pin "5"
+			(uuid "ba7674a3-664c-4b65-a575-3c88baab1519")
+		)
+		(pin "6"
+			(uuid "f09f8ece-0399-4d2a-860d-369fee19eaa5")
+		)
+		(pin "8"
+			(uuid "c5754e6a-6d5d-4160-8ff1-2ee79f4beabe")
+		)
+		(pin "10"
+			(uuid "50817185-069b-48ac-a16c-eb2d650161cd")
+		)
+		(pin "13"
+			(uuid "719bc15c-4258-481f-9a4d-7c3e0a6558fa")
+		)
+		(pin "4"
+			(uuid "6e6ddc7f-5a5b-436d-93a6-44aaad623b99")
+		)
+		(pin "11"
+			(uuid "81a546ec-450f-43da-8453-0943c047bc44")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "U1")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MCU_Module:Arduino_Nano_v2.x")
 		(at 50.8 71.12 0)
 		(unit 1)
@@ -6059,7 +6545,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 82.55 95.25 0)
+		(at 85.09 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6070,7 +6556,7 @@
 		(fields_autoplaced yes)
 		(uuid "0e340d0e-01f6-4cda-be4f-878645439ab7")
 		(property "Reference" "R3"
-			(at 85.09 93.9799 0)
+			(at 87.63 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6081,7 +6567,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 85.09 96.5199 0)
+			(at 87.63 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6092,7 +6578,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 80.772 95.25 90)
+			(at 83.312 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6103,7 +6589,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 95.25 0)
+			(at 85.09 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6114,7 +6600,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 95.25 0)
+			(at 85.09 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6141,7 +6627,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 93.98 50.8 0)
+		(at 88.9 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6152,7 +6638,7 @@
 		(fields_autoplaced yes)
 		(uuid "105d3ca6-5edd-47ca-9772-17fc367ea750")
 		(property "Reference" "Cref1"
-			(at 97.79 49.5299 0)
+			(at 92.71 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6163,7 +6649,7 @@
 			)
 		)
 		(property "Value" "470nF"
-			(at 97.79 52.0699 0)
+			(at 92.71 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6174,7 +6660,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 94.9452 54.61 0)
+			(at 89.8652 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6185,7 +6671,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 50.8 0)
+			(at 88.9 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6196,7 +6682,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 93.98 50.8 0)
+			(at 88.9 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6299,6 +6785,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 176.53 27.94 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10c34270-8edc-4522-bdc7-7395bd47cebb")
+		(property "Reference" "R15"
+			(at 176.53 21.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 176.53 24.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 176.53 29.718 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "193d2e14-8ea8-4308-b17d-ed407514c028")
+		)
+		(pin "2"
+			(uuid "62d114ee-ea93-4d9e-a5d3-121ed6906c67")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 160.02 90.17 90)
 		(unit 1)
@@ -6376,8 +6942,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 181.61 26.67 90)
+		(lib_id "power:GND")
+		(at 27.94 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6385,9 +6951,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1630074f-da1c-487d-9b25-421a00bf3e87")
-		(property "Reference" "R14"
-			(at 178.562 23.114 90)
+		(fields_autoplaced yes)
+		(uuid "1c19246a-c7ed-4478-909a-2fd796f0a7ce")
+		(property "Reference" "#PWR015"
+			(at 27.94 135.89 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6396,8 +6964,8 @@
 				)
 			)
 		)
-		(property "Value" "1M"
-			(at 182.626 22.86 90)
+		(property "Value" "GND"
+			(at 27.94 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6406,8 +6974,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 181.61 28.448 90)
+		(property "Footprint" ""
+			(at 27.94 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6418,7 +6986,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 26.67 0)
+			(at 27.94 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6428,8 +6996,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 181.61 26.67 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 27.94 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6440,15 +7008,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "800cb728-9239-44b6-b7b7-463212bf05ae")
-		)
-		(pin "2"
-			(uuid "d07b90d4-c4f6-4a04-9446-30c5f3b24235")
+			(uuid "ee7f1a3c-bf47-478c-b160-6167ec162936")
 		)
 		(instances
 			(project "nano-inductance-meter"
 				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
-					(reference "R14")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -6456,7 +7021,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 82.55 80.01 0)
+		(at 85.09 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6467,7 +7032,7 @@
 		(fields_autoplaced yes)
 		(uuid "1e6b2fd1-5d76-4f97-9292-5edd472dadee")
 		(property "Reference" "R2"
-			(at 85.09 78.7399 0)
+			(at 87.63 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6478,7 +7043,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 85.09 81.2799 0)
+			(at 87.63 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6489,7 +7054,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 80.772 80.01 90)
+			(at 83.312 80.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6500,7 +7065,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 80.01 0)
+			(at 85.09 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6511,7 +7076,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 80.01 0)
+			(at 85.09 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6538,7 +7103,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 72.39 95.25 0)
+		(at 69.85 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6548,7 +7113,7 @@
 		(dnp no)
 		(uuid "240163ff-fbd7-4091-819b-88ddbdd669f0")
 		(property "Reference" "C1"
-			(at 74.93 91.694 0)
+			(at 72.39 91.694 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6558,8 +7123,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
-			(at 73.914 98.806 0)
+		(property "Value" "10uF"
+			(at 71.374 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6570,7 +7135,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.3552 99.06 0)
+			(at 70.8152 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6581,7 +7146,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 95.25 0)
+			(at 69.85 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6592,7 +7157,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 72.39 95.25 0)
+			(at 69.85 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6618,8 +7183,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
-		(at 80.01 50.8 0)
+		(lib_id "power:VCC")
+		(at 41.91 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6627,32 +7192,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "260965be-4187-4111-9f91-2acba7c4e926")
-		(property "Reference" "Lx1"
-			(at 81.28 49.5299 0)
+		(uuid "25536aad-a939-4b20-b6c5-0ad128da8b01")
+		(property "Reference" "#PWR017"
+			(at 41.91 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "???H"
-			(at 81.28 52.0699 0)
+		(property "Value" "+5V"
+			(at 43.18 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 50.8 0)
+			(at 41.91 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6663,7 +7226,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 50.8 0)
+			(at 41.91 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 41.91 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f704df7b-de0f-4077-9713-a63e087e54d6")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 74.93 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "260965be-4187-4111-9f91-2acba7c4e926")
+		(property "Reference" "Lx1"
+			(at 76.2 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "???H"
+			(at 76.2 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6674,7 +7316,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 80.01 50.8 0)
+			(at 74.93 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6783,7 +7425,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 142.24 54.61 0)
+		(at 132.08 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6794,7 +7436,7 @@
 		(fields_autoplaced yes)
 		(uuid "2c924367-db1d-4895-9b8b-50cc20a97d6e")
 		(property "Reference" "R6"
-			(at 144.78 53.3399 0)
+			(at 134.62 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6804,8 +7446,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 144.78 55.8799 0)
+		(property "Value" "10k"
+			(at 134.62 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6816,7 +7458,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 140.462 54.61 90)
+			(at 130.302 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6827,7 +7469,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 54.61 0)
+			(at 132.08 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6838,7 +7480,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 142.24 54.61 0)
+			(at 132.08 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6947,7 +7589,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 82.55 73.66 0)
+		(at 85.09 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6957,7 +7599,7 @@
 		(dnp no)
 		(uuid "36a8b461-2a08-42b7-af33-60d4e4c56a48")
 		(property "Reference" "#PWR06"
-			(at 82.55 77.47 0)
+			(at 85.09 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6968,7 +7610,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 78.486 71.882 0)
+			(at 81.026 71.882 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6978,7 +7620,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 73.66 0)
+			(at 85.09 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6989,7 +7631,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 73.66 0)
+			(at 85.09 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7000,7 +7642,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 82.55 73.66 0)
+			(at 85.09 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7024,7 +7666,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 104.14 0)
+		(at 69.85 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7035,7 +7677,7 @@
 		(fields_autoplaced yes)
 		(uuid "727625ed-ecc8-473f-afe9-e0d809fd8d09")
 		(property "Reference" "#PWR05"
-			(at 72.39 110.49 0)
+			(at 69.85 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7046,7 +7688,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 72.39 109.22 0)
+			(at 69.85 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7056,7 +7698,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 104.14 0)
+			(at 69.85 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7067,7 +7709,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 104.14 0)
+			(at 69.85 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7078,7 +7720,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 72.39 104.14 0)
+			(at 69.85 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7122,7 +7764,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "22k"
 			(at 121.92 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7176,6 +7818,106 @@
 				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
 					(reference "R5")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Comparator:LM393")
+		(at 30.48 120.65 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "81926e97-8348-41d8-bd6b-584ec33bbf73")
+		(property "Reference" "U3"
+			(at 29.21 119.3799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LM393"
+			(at 29.21 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm393.pdf"
+			(at 30.48 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8"
+			(at 30.48 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d93fb443-48a0-47b0-b975-17c3d4ef0972")
+		)
+		(pin "1"
+			(uuid "8916f5f5-cdca-4107-aeff-147d68f5d912")
+		)
+		(pin "3"
+			(uuid "08d94516-efa0-4428-9b99-df34d9a943f1")
+		)
+		(pin "5"
+			(uuid "1eed5fc0-b18d-4885-8c7c-1b42dc89519b")
+		)
+		(pin "8"
+			(uuid "6dadb3a8-1251-433a-9071-c3c26142cba4")
+		)
+		(pin "6"
+			(uuid "48c155a8-3494-4648-9eaf-a89305b34e6a")
+		)
+		(pin "7"
+			(uuid "e74ac9de-3ea4-4d22-9420-af63b31dbe15")
+		)
+		(pin "4"
+			(uuid "d43255d2-77d4-4dd7-bc5f-7ce9759db6a6")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "U3")
+					(unit 3)
 				)
 			)
 		)
@@ -7292,6 +8034,165 @@
 				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
 					(reference "U1")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.74 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a11749c-f63e-400c-934c-300269f30b7b")
+		(property "Reference" "#PWR013"
+			(at 78.74 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 78.74 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 78.74 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4565a90-8ab8-4563-a95d-bb7b0facde8e")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 78.74 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8da828f5-a455-4e6c-9c46-9fab8ce89040")
+		(property "Reference" "C"
+			(at 80.01 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 79.248 101.092 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 79.7052 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 78.74 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0127833e-bc45-4ae6-b4a8-c9bb702d1c76")
+		)
+		(pin "1"
+			(uuid "3e3fb3bc-3931-4192-9855-116ad5036111")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "C")
+					(unit 1)
 				)
 			)
 		)
@@ -7530,8 +8431,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 82.55 104.14 0)
+		(lib_id "Device:R")
+		(at 163.83 40.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7540,10 +8441,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b0c9bd74-315d-4fe6-abd8-f5fdddc32451")
-		(property "Reference" "#PWR07"
-			(at 82.55 110.49 0)
-			(hide yes)
+		(uuid "b029b36c-a39a-41ab-9e6b-4881329e7e42")
+		(property "Reference" "R8"
+			(at 163.83 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7552,8 +8452,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 82.55 109.22 0)
+		(property "Value" "10k"
+			(at 163.83 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7562,8 +8462,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 82.55 104.14 0)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 163.83 42.418 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7574,7 +8474,88 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 104.14 0)
+			(at 163.83 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 163.83 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4daabcb1-1b24-4edf-85a1-aa2b7216ef5d")
+		)
+		(pin "2"
+			(uuid "447ab4f5-60e1-4d38-91e3-394a0e2b49f1")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 85.09 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b0c9bd74-315d-4fe6-abd8-f5fdddc32451")
+		(property "Reference" "#PWR07"
+			(at 85.09 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7585,7 +8566,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 82.55 104.14 0)
+			(at 85.09 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7608,8 +8589,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 41.91 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b52feaca-4d3d-4e4b-9f01-c3b3be7f4f33")
+		(property "Reference" "#PWR014"
+			(at 41.91 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 41.91 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 41.91 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f16e6d6-885e-4397-9536-813bf7bfa2ed")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Amplifier_Operational:MCP6004")
-		(at 154.94 40.64 0)
+		(at 144.78 40.64 0)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7620,7 +8679,7 @@
 		(fields_autoplaced yes)
 		(uuid "b5691918-2fa3-4ed3-ab74-b5620ce636be")
 		(property "Reference" "U1"
-			(at 154.94 30.48 0)
+			(at 144.78 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7630,7 +8689,7 @@
 			)
 		)
 		(property "Value" "MCP6004"
-			(at 154.94 33.02 0)
+			(at 144.78 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7640,7 +8699,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 38.1 0)
+			(at 143.51 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7651,7 +8710,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
-			(at 156.21 35.56 0)
+			(at 146.05 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7662,7 +8721,7 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
-			(at 154.94 40.64 0)
+			(at 144.78 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7725,7 +8784,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 161.29 49.53 90)
+		(at 190.5 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7734,29 +8793,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c25e2945-a414-4e4c-a804-472e0579b41d")
-		(property "Reference" "R7"
-			(at 161.29 43.18 90)
+		(uuid "b7872f3c-1e7b-4116-8c46-5bea0b27696a")
+		(property "Reference" "R16"
+			(at 193.04 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "100k"
-			(at 161.29 45.72 90)
+		(property "Value" "4k7"
+			(at 193.04 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 161.29 51.308 90)
+			(at 188.722 30.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7767,7 +8828,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 49.53 0)
+			(at 190.5 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7778,7 +8839,164 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 161.29 49.53 0)
+			(at 190.5 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e8281d8-5737-413b-95bf-9824efbe67f7")
+		)
+		(pin "2"
+			(uuid "ca52ef14-9a32-4e51-afa9-4cb3152ecc48")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 27.94 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b9c2c546-22ae-48b8-9abd-c8fc843adbf5")
+		(property "Reference" "#PWR016"
+			(at 27.94 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 29.21 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 27.94 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72b37a5d-3511-4be8-adab-cdda707341c7")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 149.86 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c25e2945-a414-4e4c-a804-472e0579b41d")
+		(property "Reference" "R7"
+			(at 149.86 43.18 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22k"
+			(at 149.86 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 149.86 51.308 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 149.86 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7804,124 +9022,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:MCP6004")
-		(at 182.88 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d05b408d-74b8-4fde-a6db-e69e3b06559d")
-		(property "Reference" "U1"
-			(at 182.88 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MCP6004"
-			(at 182.88 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 181.61 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
-			(at 184.15 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
-			(at 182.88 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1aa3e577-827d-4914-852c-103acccd79c8")
-		)
-		(pin "13"
-			(uuid "082a70d3-9b6f-48c9-a753-4cd7360538ea")
-		)
-		(pin "4"
-			(uuid "b07ffafc-7e1e-48dc-b964-caf2eed6ccfc")
-		)
-		(pin "7"
-			(uuid "393cb9da-67b0-4917-9010-ffbb48da61fe")
-		)
-		(pin "12"
-			(uuid "7f03339c-6242-46cd-9fc4-6936755b278c")
-		)
-		(pin "8"
-			(uuid "1799b7a1-0ddd-4343-a548-9a714895c6a1")
-		)
-		(pin "11"
-			(uuid "0e02aedd-ec44-4b4a-a834-4e11761f1749")
-		)
-		(pin "6"
-			(uuid "0806546c-697d-42c5-af42-02da6215d66b")
-		)
-		(pin "1"
-			(uuid "062ee876-7a58-4b33-8c9f-34b0693bd431")
-		)
-		(pin "3"
-			(uuid "f46a99ed-c337-48f5-b7e2-f2e6358961cf")
-		)
-		(pin "10"
-			(uuid "2301de76-6e55-4c59-a0d7-308f96803f5f")
-		)
-		(pin "5"
-			(uuid "7faf01c5-4b67-4dcf-b61c-ebbfa4f66227")
-		)
-		(pin "9"
-			(uuid "532a1fd0-6db9-4d7c-b7bc-869a4914244a")
-		)
-		(pin "14"
-			(uuid "06d50d20-ec0a-4de5-98d3-53cc5a643c10")
-		)
-		(instances
-			(project "nano-inductance-meter"
-				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
-		(at 72.39 35.56 90)
+		(at 69.85 35.56 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7932,7 +9034,7 @@
 		(fields_autoplaced yes)
 		(uuid "da46eccb-7ed3-4c62-90c2-f0b86d895ffc")
 		(property "Reference" "R1"
-			(at 72.39 29.21 90)
+			(at 69.85 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7942,7 +9044,7 @@
 			)
 		)
 		(property "Value" "390"
-			(at 72.39 31.75 90)
+			(at 69.85 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7952,7 +9054,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 72.39 37.338 90)
+			(at 69.85 37.338 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7963,7 +9065,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 35.56 0)
+			(at 69.85 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7974,7 +9076,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 72.39 35.56 0)
+			(at 69.85 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8191,6 +9293,181 @@
 				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
 					(reference "U1")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Comparator:LM393")
+		(at 177.8 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e88b209a-1654-49b1-adf9-7eff679fa6fd")
+		(property "Reference" "U2"
+			(at 177.8 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM393"
+			(at 177.8 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm393.pdf"
+			(at 177.8 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8"
+			(at 177.8 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8c7d6a4-0f51-4d39-840e-4ca7300a6bed")
+		)
+		(pin "2"
+			(uuid "904a29a8-99e0-484d-a52d-c7d6d50ceb4c")
+		)
+		(pin "5"
+			(uuid "6c3a862c-039a-4db3-b933-56b1ecd3260a")
+		)
+		(pin "4"
+			(uuid "ce663702-af04-464e-971a-f3aef0051c57")
+		)
+		(pin "8"
+			(uuid "980af911-de47-431e-801b-67e0ca15f0db")
+		)
+		(pin "3"
+			(uuid "d8ab91ce-7673-4371-aa10-08950b4cd50c")
+		)
+		(pin "6"
+			(uuid "50fae4d0-42cd-4ea4-81d0-3a65b79a8b1e")
+		)
+		(pin "7"
+			(uuid "98f97241-f4c1-4bf0-955e-dac96408f704")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 190.5 21.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe3885b5-6148-47f1-8fcc-02b4417b18c9")
+		(property "Reference" "#PWR012"
+			(at 190.5 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 191.77 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 190.5 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17bc680d-9844-4fd3-8438-96d2e31ed2fc")
+		)
+		(instances
+			(project "nano-inductance-meter"
+				(path "/d4d5a955-4390-4c0c-a531-39dbbfc584c9"
+					(reference "#PWR012")
+					(unit 1)
 				)
 			)
 		)

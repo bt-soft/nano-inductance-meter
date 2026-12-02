@@ -1,6 +1,6 @@
 # nano-inductance-meter
 
-Induktivitásmérő **lecsengés (ringing) méréssel**: Arduino Nano + MCP6004 komparátor + Nokia 5110 LCD. 
+Induktivitásmérő **lecsengésméréssel**: Arduino Nano, MCP6004 jelerősítő, LM393 komparátor és Nokia 5110 LCD.
 
 
 ![A kütyü próbapanelon](/breadboard.jpg)
@@ -19,15 +19,51 @@ ahol `T = 1/f` a rezgés periódusideje. A C értéke ismert (kalibrálással po
 
 ## Hardver
 
+A mérvadó kapcsolási rajz a [KiCad-forrás](./kicad/nano-inductance-meter.kicad_sch).
+A régi [PNG](./schematics.png), [PDF](./shematics.pdf) és a fenti próbapanel-fotó nem feltétlenül
+a jelenlegi kapcsolást mutatja.
+
+### A mérőáramkör
+
+- **Lx1 és Cref1:** a mérendő tekercs a 470 nF névleges értékű Cref1-gyel párhuzamosan
+  kapcsolódik. A jelenlegi kondenzátor multiméterrel mért értéke kb. 465 nF; ezt használja
+  a program `C_NOM` alapértékként.
+- **R1 (390 Ω):** a D9 gerjesztőimpulzusát vezeti a rezgőkör jeloldalára.
+- **R2 és R3 (100 kΩ), C1 (100 µF), U1C:** az 5 V-os tápból kb. 2,5 V-os referenciafeszültséget
+  állítanak elő. Az osztót C1 szűri, az U1C követőként puffereli; Lx1 és Cref1 másik vége
+  erre a pufferelt referenciára csatlakozik, **nem a GND-re**.
+- **U1B és U1D (MCP6004):** két neminvertáló erősítőfokozat a lecsengő jel számára.
+  Az U1B visszacsatolásában R4 (10 kΩ), R5 (22 kΩ) és C2 (100 nF) található;
+  az U1D visszacsatolását R6 (10 kΩ) és R7 (22 kΩ) adja.
+- **U2A (LM393):** az erősített jelet a referenciafeszültséggel hasonlítja össze.
+  R8 (10 kΩ) kapcsolja az erősítő kimenetét a komparátor bemenetére, R15 (1 MΩ)
+  pozitív visszacsatolást ad, R16 (4,7 kΩ) pedig felhúzza a nyitott kollektoros kimenetet
+  +5 V-ra. A kimenet a Nano D8 bemenetére megy.
+- **SW1:** kalibrálógomb a D2 és a GND között.
+
+**Tápellátás:** a KiCad-rajzon jelenleg az U1 és U2 táplábai nem szerepelnek bekötött
+egységként. A megépítésnél külön gondoskodni kell a tápjukról: az MCP6004 4. lába +5 V,
+11. lába GND; az LM393 8. lába +5 V, 4. lába GND. Az IC-k közelében tápfeszültség-hidegítés
+is szükséges. A megépített készülék bekötését a rajz alapján ellenőrizd.
+
+### Nano és kijelző
+
 | Láb | Funkció |
 |-----|---------|
-| D9 (PB1) | töltőimpulzus kimenet, 390 Ω-on át az Lx-hez; a másik vég VREF-en van. Mérés  közben Hi-Z. |
-| D8 (ICP1) | az MCP6004 „A” komparátorának kimenete (négyszögjel) → Timer1 input capture |
+| D9 (PB1) | gerjesztőimpulzus R1-en át; mérés közben nagy impedanciás bemenet |
+| D8 (ICP1) | U2A komparátor kimenete → Timer1 input capture |
 | D2 | kalibráló gomb (belső felhúzással, a gomb GND-re húz) |
 | D3, D4, D5, D6, D7 | Nokia 5110: SCLK, DIN, D/C, CS, RST |
 
+J1 a kijelző csatlakozója. JP1 a kijelző tápját 3,3 V és 5 V között választja;
+csak a kijelző modulja által támogatott feszültséget használd. A jelek R9–R13
+(10 kΩ) ellenállásokon át érkeznek, amelyeket JP2–JP6 külön-külön áthidalhat.
+Ezek a soros ellenállások **nem feszültségosztók**: 3,3 V-os logikát igénylő kijelzőnél
+ellenőrizd az 5 V-os Nano-jelek megengedhetőségét, és szükség esetén használj szintillesztést.
+R14 (390 Ω) a háttérvilágítás körében van.
 
-![Kacsolási rajz](/schematics.png)
+Az Lx1 mérőpontokra csak önálló, feszültségmentes tekercset csatlakoztass; a készülék
+nem külön üzemmódban méri ismeretlen, külső áramkörben lévő LC-kör rezonanciáját.
 
 ## A működés pontosan
 
@@ -43,7 +79,8 @@ ahol `T = 1/f` a rezgés periódusideje. A C értéke ismert (kalibrálással po
 5. **Várakozás:** 2 ms szünet, hogy a maradék lecsengés elhaljon a következő mérési ciklus előtt.
 6. **Érvényesség:** a mérési ciklus érvényes, ha
    - legalább 4 él volt (`MIN_EDGES`), és
-   - `maxD / minD ≤ 5/4` (`MAX_JITTER_NUM/DEN`), vagyis nincs kihagyott vagy zajos él.
+   - `maxD / minD ≤ 5/4` (`MAX_JITTER_NUM/DEN`). Ez kiszűri az erősen eltérő
+     időközöket, de önmagában nem bizonyítja, hogy nem maradt ki él.
 
    Érvényes mérési ciklusnál az eredmény: `sumTicks / (élek száma − 1)`, azaz az átlagos periódusidő tickben.
    Érvénytelennél 0.
@@ -73,40 +110,48 @@ avgT += 0.04 · (T − avgT)          (AVG_ALPHA)
 - 1 mH-tól mH-ban (1 vagy 2 tizedesjeggyel), alatta µH-ban (`uH` felirat, 0–2 tizedesjeggyel) jelenik meg.
 - Alatta a frekvencia (`f = 1/T`): 1 kHz-től kHz-ben, alatta Hz-ben.
 - Ha nincs érvényes mérés: `---` és `Nincs lecsengo jel`, valamint hibakeresési adatok
-  (`el:` az élek száma, `T:` a legkisebb–legnagyobb időköz tickben).
+  (`el:` az élek száma, `T:` a legkisebb–legnagyobb időköz tickben). Ezek az
+  **utolsó mérési ciklus** adatai, nem az öt ciklus összesített hibája. Két él alatt
+  még nincs időköz: a kezdeti értékek 65535 és 0. A hosszú szöveg a 84×48-as
+  kijelzőn sort törhet vagy levágódhat.
 - A mérés minden ciklusban fut, de az LCD-t a villogás elkerülésére csak `DISPLAY_INTERVAL_MS` (800 ms)
   időközönként rajzolja újra.
 
 ## Mérési tartomány
 
 A számok a névleges `C = 465 nF` (multiméterrel kimért) párhuzamos kondenzátorra vonatkoznak. 
-Ez elméleti és becsült, nem mért tartomány: a valós határokat a tekercs ohmos vesztesége (Q-ja), a komparátor és a huzalozás befolyásolja.
-
-**Gyakorlati tartomány: kb. 2 µH … 300 mH**, a rezgési frekvencia ekkor kb. 150 kHz … 400 Hz.
+Az alábbi számok elméleti értékek és becslések, nem igazolt mérési tartományok: a valós
+határokat a tekercs vesztesége, a jelerősítő, a komparátor, a firmware és a huzalozás is
+befolyásolja. A megépített készülék a 47 µH-os tekercset méri, az 1 µH-os tekercsnél
+jelenleg nem ad érvényes mérést. Az 1 µH–10 mH tartomány és az 5%-os pontosság
+nem tekinthető igazoltnak.
 
 ### Az alsó határ (kis L, nagy frekvencia)
 
-- **Megszakítás-késleltetés:** minden felfutó él egy megszakítást (ISR) indít, ami kb. 4–5 µs-ig fut. A rezgés
-  periódusidejének ennél lényegesen hosszabbnak kell lennie, különben élek maradnak ki, és a jitter-ellenőrzés
-  (`maxD/minD ≤ 5/4`) a mérési ciklust eldobja. Ez kb. **150–200 kHz** felső frekvenciahatárt ad.
-- **Komparátor sávszélessége:** az MCP6004 erősítés-sávszélesség szorzata kb. 1 MHz, a slew rate kb. 0,6 V/µs,
-  így 100–200 kHz fölött a négyszögjel torzul.
-- **Időfelbontás:** 1 tick = 62,5 ns. 230 kHz-en a periódus kb. 69 tick, tehát egy tick kb. 1,5% hiba (L-ben kb. 3%).
-  Az élek közti időközök átlagolása (`sumTicks / (n−1)`) ezt javítja, de a pontosság lefelé romlik.
+- **Megszakítás-késleltetés:** minden rögzített felfutó él megszakítást indít. Rövid
+  periódusidőnél élek maradhatnak ki; az időközök ellenőrzése ezt nem minden esetben
+  ismeri fel. A tényleges határt a fordított programmal és méréssel kell meghatározni.
+- **Jelfeldolgozás:** az MCP6004 erősítőfokozatainak sávszélessége és az LM393 válaszideje,
+  valamint a lecsengő jel amplitúdója és a komparátor hiszterézise is korlátozza az
+  érzékelhető élek számát. Az 1 µH-os tekercsnél megfigyelt hiba pontos oka még nem tisztázott.
+- **Időfelbontás:** 1 tick = 62,5 ns. 230 kHz-en a periódus kb. 69 tick, tehát egy tick
+  kb. 1,5%-nyi periódusidőnek felel meg (az ebből számolt L-ben kb. 3%). Az időközök
+  átlagolása csökkentheti a kvantálás hatását, de a pontosságot ez önmagában nem garantálja.
 - **Parazita induktivitás és kapacitás:** néhány µH alatt a bekötés, a próbapanel és a vezetékek saját induktivitása
   már összemérhető a mérendővel.
 
 ### A felső határ (nagy L, kis frekvencia)
 
-- **Időtúllépés:** a gyűjtés 10 ms-ig tart (`TIMEOUT_US`), és legalább 4 él kell (`MIN_EDGES`). Az első él a
-  letöltés után legfeljebb egy periódussal később érkezik, ezért a periódusidő legfeljebb kb. 2,5 ms lehet
-  (**kb. 400 Hz → L ≈ 0,34 H**). Ennél lassabb lecsengésből nem gyűlik össze elég él.
-- **Timer1 túlcsordulás:** a 16 bites számláló 16 MHz-en 4,096 ms alatt fordul körbe, az időközt `uint16_t`-ben
-  számoljuk. Egy periódus nem lehet hosszabb ennél (**kb. 244 Hz → L ≈ 0,78 H**). A 10 ms-os időtúllépés ennél
-  szigorúbb, ezért az dönt.
+- **Időtúllépés:** a gyűjtés 10 ms-ig tart (`TIMEOUT_US`), és legalább 4 él kell
+  (`MIN_EDGES`). Ezek között három teljes periódus van; hogy beleférnek-e, az első
+  érzékelt él időpontjától és a lecsengés hosszától is függ. A 2,5 ms-os periódus
+  (kb. 400 Hz, `C = 465 nF` mellett kb. 0,34 H) csak közelítő példa, nem éles határ.
+- **Timer1 túlcsordulás:** a 16 bites számláló 16 MHz-en 4,096 ms alatt fordul körbe, az
+  időközt `uint16_t`-ben számoljuk. Ennél hosszabb periódus esetén a számított időköz
+  körbefordul és hibás lesz; az időtúllépés és a négyél-követelmény a lassú rezgést is korlátozza.
 - **Gyenge gerjesztés:** a töltőimpulzus 300 µs hosszú, 390 Ω-on át. Nagy L-nél az áram lassan nő
-  (időállandó `L/R`), ezért kevés energia kerül a körbe, és a lecsengés kicsi és gyorsan elhal.
-  Kb. 100 mH fölött ezért a mérés fokozatosan bizonytalanabb, és a jel eltűnhet a komparátor küszöbe alatt.
+  (közelítő időállandó `L/R`), ezért kevés energia kerülhet a körbe, és a jel
+  a komparátor küszöbe alá kerülhet. A határ a megépített áramkörön ellenőrizendő.
 - **Csillapítás:** a tekercs soros ellenállása és a veszteségei miatt a rezgés néhány periódus alatt elhalhat.
   Rossz Q-jú (például vasmagos, nagy ohmos) tekercsnél a 4 élt sem sikerül összegyűjteni.
 
@@ -114,8 +159,8 @@ Ez elméleti és becsült, nem mért tartomány: a valós határokat a tekercs o
 
 | L | f | T | Megjegyzés |
 |---|---|---|------------|
-| 1 µH | 233 kHz | 4,3 µs | a határ fölött, megbízhatatlan |
-| 2,2 µH | 157 kHz | 6,4 µs | határeset |
+| 1 µH | 233 kHz | 4,3 µs | a megépített készüléken jelenleg nem ad érvényes mérést |
+| 2,2 µH | 157 kHz | 6,4 µs | működése ellenőrzendő |
 | 4,7 µH | 108 kHz | 9,3 µs | |
 | 10 µH | 74 kHz | 13,6 µs | |
 | 47 µH | 34 kHz | 29,4 µs | a kalibráló tekercs (`L_CAL`) |
@@ -125,12 +170,12 @@ Ez elméleti és becsült, nem mért tartomány: a valós határokat a tekercs o
 | 4,7 mH | 3,4 kHz | 294 µs | |
 | 10 mH | 2,3 kHz | 429 µs | |
 | 47 mH | 1,08 kHz | 929 µs | |
-| 100 mH | 738 Hz | 1,36 ms | gyengülő jel |
-| 470 mH | 340 Hz | 2,9 ms | a 10 ms-os időtúllépés miatt már nem mérhető megbízhatóan |
-| 1 H | 233 Hz | 4,3 ms | nem mérhető |
+| 100 mH | 738 Hz | 1,36 ms | a gerjesztés korlátozhat |
+| 470 mH | 340 Hz | 2,9 ms | az időtúllépés miatt határeset |
+| 1 H | 233 Hz | 4,3 ms | a periódusidő meghaladja a Timer1 körbefordulási idejét |
 
 A frekvencia kiszámítása másik kondenzátorral: `f = 1 / (2·π·√(L·C))`. A mérési tartomány a frekvenciahatárok
-(kb. 400 Hz … 150 kHz) alapján eltolható: kisebb C-nél a rezgés gyorsabb, így a nagy L-ek jobban mérhetők, a kis L-ek
+(a ténylegesen működő frekvenciahatárokon belül) eltolható: kisebb C-nél a rezgés gyorsabb, így a nagy L-ek jobban mérhetők, a kis L-ek
 viszont kikerülnek a tartományból. Nagyobb C-nél ennek az ellenkezője igaz. Ezért van egy másik lehetséges
 `C_NOM = 82 nF` érték kikommentelve a kódban: ezzel a tartomány a nagyobb induktivitások felé tolódik.
 
